@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: tax-retirement-structuring
+  version: 1.0.0
+  display_name: "Steuer- & Vorsorge-Strukturierung"
+  description: "Steuer- und Vorsorge-Strukturierung (High-level). Fuehrt durch strukturierte Fragen zu Steuersituation, Vorsorgegefaessen und Optimierungshebeln. Identifiziert Abzuege, PK-Einkauf-Potenzial, Saeule-3a-Nutzung, Steuerdomizil-Effekte und Dokumentenbedarf. Keine Steuerberatung im rechtlichen Sinn. Schweizer Kontext als Standard."
+  repository: https://github.com/philippfrenzel/tax-retirement-structuring
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - steuern
+    - vorsorge
+    - steueroptimierung
+    - steuererklaerung
+    - saeule-3a
+    - pensionskasse
+    - pk-einkauf
+    - steuerabzuege
+    - altersvorsorge
+    - schweiz
+spec:
+  skills:
+    - name: tax-retirement-structuring
+      display_name: "Steuer- & Vorsorge-Strukturierung"
+      description: "Fuehrt durch 5 Phasen: Situationsaufnahme, Optimierungshebel, Vorsorge-Architektur, Steuererklaerung-Checkliste und Bericht. Keine Steuerberatung im rechtlichen Sinn."
+      path: ./skills/SKILL.md
+      tags:
+        - steuern
+        - vorsorge
+        - steueroptimierung
+  instructions:
+    - name: swiss-tax-retirement-reference
+      display_name: "Schweizer Steuer- & Vorsorge-Referenzdaten"
+      description: "Steuersystem (Bund/Kanton/Gemeinde), Vorsorgesystem (AHV/BVG/3a/3b), Steuerabzuege, PK-Einkauf, Kapitalbezugssteuer, Steuerdomizil-Vergleich, Fristen, haeufige Fehler."
+      path: ./references/swiss-tax-retirement-reference.md
+      tags:
+        - steuern
+        - vorsorge
+        - referenz
